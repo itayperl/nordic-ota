@@ -1,0 +1,20 @@
+[project]
+name = "nordic-ota"
+version = "0.1.0"
+description = "Nordic nRF OTA update tool"
+readme = "README.md"
+authors = [
+    { name = "Itay Perl", email = "itay.perl@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "bleak~=1.0",
+    "pydantic~=2.11",
+]
+
+[project.scripts]
+nordic-ota = "nordic_ota.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
